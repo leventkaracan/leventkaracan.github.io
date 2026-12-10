@@ -101,12 +101,12 @@
       {%- for item in news -%}
         {
           {%- if item.inline -%}
-            {%- assign title = item.content | remove: '<p>' | remove: '</p>' | escape | strip -%}
+            {%- assign title = item.content | remove: '<p>' | remove: '</p>' | escape | strip  | replace: '&#39;', '’' -%}
           {%- else -%}
-            {%- assign title = item.title | escape -%}
+            {%- assign title = item.title | escape  | replace: '&#39;', '’' -%}
           {%- endif -%}
           id: "news-{{ title | slugify }}",
-          title: {{ title | emojify | jsonify }},
+          title: '{{ title | emojify }}',
           description: "{{ item.description | strip_html | strip_newlines | escape }}",
           section: "News",
           {%- unless item.inline -%}
@@ -121,12 +121,12 @@
           {%- for item in collection.docs -%}
             {
               {%- if item.inline -%}
-                {%- assign title = item.content | remove: '<p>' | remove: '</p>' | escape | strip -%}
+                {%- assign title = item.content | remove: '<p>' | remove: '</p>' | escape | strip  | replace: '&#39;', '’' -%}
               {%- else -%}
-                {%- assign title = item.title | escape -%}
+                {%- assign title = item.title | escape  | replace: '&#39;', '’' -%}
               {%- endif -%}
               id: "{{ collection.label }}-{{ title | slugify }}",
-              title: {{ title | emojify | jsonify }},
+              title: '{{ title | emojify }}',
               description: "{{ item.description | strip_html | strip_newlines | escape }}",
               section: "{{ collection.label | capitalize }}",
               {%- unless item.inline -%}
