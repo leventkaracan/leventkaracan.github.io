@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper *One-Step Specular Highlight Removal with Adapted Diffusion Models* was presented at **ICCV 2025** in Honolulu, Hawai'i, as a poster and in the conference's live demo session.
+Our paper *One-Step Specular Highlight Removal with Adapted Diffusion Models* was presented at **ICCV 2025** in Honolulu, Hawaii, both as a poster and in the live demo session.
