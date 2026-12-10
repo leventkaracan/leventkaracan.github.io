@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-**Personel News!** I have officially been awarded the academic title of Associate Professor by the Interuniversity Council of Türkiye (ÜAK).
+**Personal News!** I have officially been awarded the academic title of Associate Professor by the Interuniversity Council of Türkiye (ÜAK).

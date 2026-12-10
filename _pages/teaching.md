@@ -2,7 +2,7 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Courses
+description: Courses I currently teach at Gaziantep University.
 nav: true
 nav_order: 6
 ---
@@ -60,4 +60,13 @@ nav_order: 6
   </div>
   {% endif %}
 {% endif %}
+</div>
+
+<div class="past-courses">
+  <h2>Previously taught</h2>
+  <p>At Iskenderun Technical University (2020&ndash;2023):</p>
+  <ul>
+    <li><strong>Graduate:</strong> 3D Imaging, Computer Graphics, Deep Generative Models, Optimization Algorithms, Cryptography Techniques, Semantic Web Programming</li>
+    <li><strong>Undergraduate:</strong> Formal Languages and Automata, Fundamentals of Computer Graphics, Human&ndash;Computer Interaction, Introduction to Software Engineering, Game Programming, Design and Animation</li>
+  </ul>
 </div>

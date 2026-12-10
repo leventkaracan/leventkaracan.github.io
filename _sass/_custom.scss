@@ -1,0 +1,185 @@
+/*******************************************************************************
+ * Site-specific refinements (Levent Karacan)
+ * Loaded after the al-folio base styles so these rules take precedence.
+ ******************************************************************************/
+
+// ---------- Header / about page ----------
+.post-header {
+  .post-title {
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+
+  .desc {
+    color: var(--global-text-color-light);
+    font-size: 1.05rem;
+  }
+}
+
+.profile {
+  img {
+    border-radius: 12px !important;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12) !important;
+  }
+
+  .more-info {
+    font-family: inherit;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-top: 0.75rem;
+    color: var(--global-text-color-light);
+
+    p {
+      display: block;
+    }
+
+    strong {
+      color: var(--global-text-color);
+      font-weight: 500;
+    }
+  }
+}
+
+// Section headings on the landing page (news, selected publications)
+.post article > h2 {
+  font-size: 1.35rem;
+  font-weight: 500;
+  margin-top: 2.25rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid var(--global-theme-color);
+  display: inline-block;
+
+  a {
+    text-transform: capitalize;
+  }
+}
+
+// Research-interest chips
+.research-interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.25rem 0 1.25rem;
+
+  .ri-tag {
+    display: inline-block;
+    padding: 0.2rem 0.75rem;
+    font-size: 0.82rem;
+    border-radius: 999px;
+    color: var(--global-theme-color);
+    border: 1px solid var(--global-theme-color);
+    background-color: var(--global-bg-color);
+    white-space: nowrap;
+  }
+}
+
+// ---------- News ----------
+.news {
+  table {
+    th[scope="row"] {
+      font-weight: 500;
+      color: var(--global-theme-color);
+      white-space: nowrap;
+      padding-right: 1rem;
+    }
+
+    tr + tr th,
+    tr + tr td {
+      border-top: 1px solid var(--global-divider-color);
+    }
+
+    td,
+    th {
+      padding-top: 0.55rem;
+      padding-bottom: 0.55rem;
+    }
+  }
+}
+
+// ---------- Publications ----------
+.publications {
+  ol.bibliography li {
+    border-radius: 10px;
+    padding: 0.6rem 0.5rem;
+    margin-bottom: 0.4rem;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+      background-color: rgba(127, 127, 127, 0.06);
+    }
+
+    .abbr abbr {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding: 0.3rem 0.4rem;
+    }
+
+    .preview {
+      border-radius: 6px;
+    }
+
+    .title {
+      font-weight: 500;
+    }
+
+    .links a.btn {
+      border-radius: 6px;
+    }
+  }
+
+  h2.bibliography {
+    color: var(--global-theme-color);
+    opacity: 0.85;
+  }
+}
+
+// ---------- Teaching cards ----------
+.projects {
+  .card {
+    border-radius: 12px;
+    overflow: hidden;
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
+
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+    }
+  }
+}
+
+.past-courses {
+  margin-top: 2.5rem;
+
+  h2 {
+    font-size: 1.35rem;
+    font-weight: 500;
+    padding-bottom: 0.35rem;
+    border-bottom: 2px solid var(--global-theme-color);
+    display: inline-block;
+  }
+
+  ul {
+    padding-left: 1.2rem;
+  }
+
+  li {
+    margin-bottom: 0.4rem;
+  }
+}
+
+// ---------- CV ----------
+.cv .card {
+  border-radius: 12px;
+}
+
+// ---------- Contact block ----------
+.social {
+  .contact-note {
+    max-width: 38rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

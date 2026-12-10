@@ -1,4 +1,5 @@
 ---
+published: false # leftover al-folio demo page, hidden
 layout: page
 title: submenus
 nav: false

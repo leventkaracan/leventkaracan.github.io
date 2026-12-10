@@ -2,96 +2,106 @@
   type: map
   contents:
     - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
-    - name: Languages
-      value: English, German
+      value: Levent Karacan
+    - name: Position
+      value: Associate Professor, Department of Computer Engineering, Gaziantep University
+    - name: Email
+      value: <a href="mailto:lkaracan@gantep.edu.tr">lkaracan@gantep.edu.tr</a>
+    - name: Research Areas
+      value: Computer Vision, Image and Video Processing, Computer Graphics, Deep Generative Models
+
+- title: Academic Positions
+  type: time_table
+  contents:
+    - title: Assistant Professor → Associate Professor
+      institution: Gaziantep University, Department of Computer Engineering
+      year: 2023 – present
+      description:
+        - "Associate Professor title conferred by the Interuniversity Council of Türkiye (ÜAK) in 2025."
+    - title: Assistant Professor
+      institution: Iskenderun Technical University, Department of Computer Engineering
+      year: 2020 – 2023
+    - title: Research Assistant
+      institution: Iskenderun Technical University, Department of Computer Engineering
+      year: 2018 – 2020
+    - title: Visiting Researcher
+      institution: Amsterdam Machine Learning Lab (AMLab), University of Amsterdam
+      year: 2018 – 2019
+      description:
+        - "Worked with Zeynep Akata (October 2018 – January 2019), supported by the TÜBİTAK 2214-A fellowship."
+    - title: Research Assistant
+      institution: Hacettepe University, Department of Computer Engineering
+      year: 2012 – 2018
+    - title: Research Assistant
+      institution: Mustafa Kemal University
+      year: 2011 – 2012
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
+    - title: Ph.D. in Computer Engineering
+      institution: Hacettepe University, Ankara
+      year: 2019
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
-      description:
-        - Description 1.
-        - Description 2.
+        - "Advisors: Aykut Erdem and Erkut Erdem"
+    - title: M.Sc. in Computer Engineering
+      institution: Hacettepe University, Ankara
+      year: 2013
+    - title: B.Sc. in Computer Engineering
+      institution: Erciyes University, Kayseri
+      year: 2011
 
-- title: Experience
+- title: Research Projects
   type: time_table
   contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
-      description:
-        - Description 1.
-        - Description 2.
+    - title: Use of Diffusion Probabilistic Models for Enhancement and Restoration of Burst Images
+      institution: TÜBİTAK 1001
+      year: 2024 – 2026
+    - title: A Self-Supervised Deep Learning Approach for Video Stabilization
+      institution: TÜBİTAK 3501
+      year: 2021 – 2024
+    - title: The Use of Multiple Cues and Contextual Knowledge in Computer Vision
+      institution: TÜBİTAK
+      year: 2012 – 2015
 
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
+- title: Supervised Theses (M.Sc.)
   type: time_table
   contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
+    - title: Domain-Aware Knowledge Distillation for Heterogeneous One-Shot Federated Learning Using Diffusion Models
+      maindescription: "Student: Şeyda Gülgün Oğan"
+      year: ongoing
+    - title: Crack Detection from Surface Images with Conditional Diffusion Models
+      maindescription: "Student: Onur Bostancıoğlu"
+      year: 2025
+    - title: "SpatialCore: Efficient Spatial-Compositional Reasoning for Multi-Modal Visual Understanding"
+      maindescription: "Student: Ufuk Özkul"
+      year: 2025
+    - title: Classification and Identification of Steel Scrap with Deep Learning
+      maindescription: "Student: Sefa Temur"
+      year: 2024
+    - title: A Novel Interpolation-Based Video Stabilization Method
+      maindescription: "Student: Semiha Dervişoğlu"
+      year: 2023
+    - title: A Lightweight Filtering Model for Enhancing Extremely Dark Burst Images
+      maindescription: "Student: Hasan Avşar"
+      year: 2023
 
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 1921
-      items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
-      items:
-        - Max Planck Medal
-
-- title: Academic Interests
+- title: Teaching
   type: nested_list
   contents:
-    - title: Topic 1.
+    - title: Gaziantep University (undergraduate)
       items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
+        - CSE 103 Introduction to Computer Engineering
+        - CSE 203 Data Structures
+        - CSE 208 Algorithms
+    - title: Iskenderun Technical University (graduate)
       items:
-        - Description 1.
-        - Description 2.
+        - 3D Imaging · Computer Graphics · Deep Generative Models · Optimization Algorithms · Cryptography Techniques · Semantic Web Programming
+    - title: Iskenderun Technical University (undergraduate)
+      items:
+        - Formal Languages and Automata · Fundamentals of Computer Graphics · Human–Computer Interaction · Introduction to Software Engineering · Game Programming · Design and Animation
 
-- title: Other Interests
+- title: Professional Memberships
   type: list
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - IEEE Signal Processing Society (since 2023)

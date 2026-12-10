@@ -1,4 +1,5 @@
 ---
+published: false # leftover al-folio demo page, hidden
 layout: profiles
 permalink: /people/
 title: people
